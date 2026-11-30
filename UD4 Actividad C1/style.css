@@ -1,0 +1,85 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: #fff5f7;
+  color: #831843;
+}
+
+div{
+  text-align: center;
+  padding: 25px;
+}
+
+.header {
+  height: 70px;
+  background-color: #ffd1dc;
+}
+
+.contenedor {
+  padding: 2rem;
+}
+
+.contenedor h1 {
+  color: #9d174d;
+  text-align: center;
+}
+
+#productos {
+  padding: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  justify-content: center;
+}
+
+.tarjeta {
+  width: 240px;
+  background-color: #ffffff;
+  border: 1px solid #f9c2d1; 
+  border-radius: 10px;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.imagen-producto {
+  width: 100%;
+  height: 140px;
+  background-color: #eaecf0;
+}
+
+.tarjeta h3 {
+  color: #9d174d;
+}
+
+.tarjeta p {
+  color: #6b7280;
+}
+
+.precio {
+  font-weight: bold;
+  color: #db2777;
+}
+
+button {
+  background-color: #db2777;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+button:hover {
+  background-color: #9d174d;
+}
+
+.destacado{
+  background-color: #d45976;
+  border-radius: 8px;
+}
+
