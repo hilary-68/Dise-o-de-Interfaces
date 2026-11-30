@@ -29,7 +29,7 @@ const caja= document.getElementById("caja")
 function cambioColor() {
     caja.style.backgroundColor = "rgb(255, 227, 245)"
 }
- e
+
 caja.addEventListener("mouseover", cambioColor)
 
 caja.addEventListener("mouseleave", () => {
