@@ -1,0 +1,54 @@
+body{
+    font-family: 'Courier New', Courier, monospace;
+    background-color: rgb(255, 246, 234);
+}
+
+h1{
+    text-align: center;
+}
+
+section{
+    margin: 45px;
+}
+
+button{
+    border-radius: 8px;
+    padding: 8px 16px;
+    cursor: pointer;
+    font-weight: bold;
+    background-color: antiquewhite;
+}
+
+.galeria{
+    border: 1px solid burlywood;
+    text-align: center;
+    padding: 15px 35px;
+}
+
+.tab.activa{
+    background-color: rgb(242, 200, 137);
+}
+
+.panel-tab {
+    display: none;
+    padding: 15px;
+    border: 1px solid burlywood;
+}
+
+.panel-tab.visible {
+    display: block;
+}
+
+#visor{
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.carrusel{
+    width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+}
