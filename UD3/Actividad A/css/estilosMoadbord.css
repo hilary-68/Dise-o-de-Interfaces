@@ -1,0 +1,81 @@
+/*estilos que
+vienen del moodboard (colores, fuentes, etc.)*/
+
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Narrow:ital,wght@0,400..700;1,400..700&family=Julius+Sans+One&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+
+body {
+    padding-top: 89px;
+    font-family: 'Source Sans Pro', sans-serif;
+    color: #363E4F;
+    background-color: #F6F2EF;
+}
+
+header {
+    border-bottom: solid 1px #363E4F;
+    background-color: #8EA39D;
+    width: 100%;
+    padding: 8px 15px;
+}
+
+
+nav a {
+    margin-left: 8px;
+    color: #232833;
+    text-decoration: none;
+    font-weight: 200;
+}
+
+a:hover {
+    color: #F6F2EF;
+}
+
+h1 {
+    font-family: 'Julius Sans One', sans-serif;
+    color: #363E4F;
+    margin: 0;
+}
+
+
+main {
+    padding: 12px;
+}
+
+.introduccion,
+.imagenes,
+.funciones article,
+.titulo-seccion,
+.contenido-principal > article {
+    border: solid 1px #363E4F;
+    border-radius: 10px;
+    padding: 15px;
+    background-color: #D9DFE3;
+    width: 100%;
+}
+
+
+.funciones article{
+    padding: 15px;
+    width: 100%;
+    height: 100%;
+}
+
+h4, h5 {
+    font-family: 'Archivo Narrow', sans-serif;
+    color: #363E4F;
+    margin: 0;
+}
+
+footer {
+    border-top: solid 1px #363E4F;
+    padding-top: 2px;
+    padding: 15px;
+    background-color: #8EA39D;
+    color: #363E4F;
+    text-align: right;
+}
+
+footer a{
+    margin-right: 10px;
+    color: #8EA39D;
+}

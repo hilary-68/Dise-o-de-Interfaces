@@ -1,0 +1,113 @@
+/*estrucutura*/
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas:
+    "header"
+    "main"
+    "footer";
+}
+
+header {
+    grid-area: header;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+header nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+main {
+    grid-area: main;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-areas:
+    "a a b"
+    "c c c";
+    gap: 15px;
+    align-content: start;
+}
+
+.introduccion {
+    position: relative;
+    grid-area: a;
+}
+
+.imagenes {
+    grid-area: b;
+}
+
+.funciones {
+    grid-area: c;
+    display: flex;
+    align-items: center; 
+    column-gap: 15px;
+}
+
+footer {
+    grid-area: footer;
+}
+
+.redes{
+    width: 30px;
+    height: auto;
+}
+
+
+/*Grid de paginas secundarias*/
+
+body.pagina-secundaria main {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "titulo"
+        "principal";
+}
+
+.titulo-seccion {
+    grid-area: titulo;
+}
+
+.contenido-principal {
+    grid-area: principal;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+@media (max-width: 768px) {
+    main,
+    .funciones,
+    .contenido-principal {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "a"
+            "b"
+            "c";
+    }
+
+    body.pagina-secundaria main {
+        grid-template-areas:
+            "titulo"
+            "principal";
+    }
+}

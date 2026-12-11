@@ -1,0 +1,61 @@
+/*para definir otros estilos
+(los botones, zonas de la pantalla, etc.*/
+
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+
+button {
+    position: absolute;
+    right: 8px;
+    bottom: 8px;
+    padding: 10px;
+    background-color: #363E4F;
+    color: #F6F2EF;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+    background-color: #8EA39D;
+    color: #232833;
+    transform: translateY(-3px);
+}
+
+img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+video{
+    width: 100%;
+    border-radius: 6px;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.funciones article img {
+    opacity: 0;
+    animation: aparecer 0.9s ease-out 0.5s forwards;
+}
+
+.logo {
+    height: 76px;
+    width: auto;
+    object-fit: contain;
+}
+
